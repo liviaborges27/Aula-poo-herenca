@@ -1,4 +1,4 @@
-class Pessoa{
+abstract class Pessoa{
     //atributos
     private nome: string;
     private cpf: number ;
